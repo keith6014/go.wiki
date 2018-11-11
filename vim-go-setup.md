@@ -8,16 +8,11 @@ curl -fLo ~/.vim/autoload/plug.vim --create-dirs https://raw.githubusercontent.c
 git clone https://github.com/fatih/vim-go.git ~/.vim/plugged/vim-go
 mkdir -p ~/.vim && cd ~/.vim && git clone https://github.com/gabrielelana/vim-markdown.git
 export GOPATH=~/go/ #need to install Go Depedencies
-```
-```bash
-vim +c 'GoInstallBinaries'
 vim +'GoInstallBinaries' +qall
+rm -rf $GOPATH/bin/gocode
+go get -u github.com/visualfc/gocode && unset GOPATH
+vim +'PlugInstall' +qall
 ```
-
-```bash
-export GOPATH=~/go/; rm -rf $GOPATH/bin/gocode
-GOPATH=~/go go get -u github.com/visualfc/gocode && unset GOPATH
-vim +c 'PlugInstall'
 
 
 ```bash
