@@ -1,5 +1,5 @@
-=== Golang 1.11.2 linux/amd64 modules ===
-==== Requirements ====
+### Golang 1.11.2 linux/amd64 modules ###
+#### Requirements ####
 * vim-8.1
 * golang 1.11.2 
 
@@ -9,6 +9,15 @@ git clone https://github.com/fatih/vim-go.git ~/.vim/plugged/vim-go
 mkdir -p ~/.vim && cd ~/.vim && git clone https://github.com/gabrielelana/vim-markdown.git
 export GOPATH=~/go/ #need to install Go Depedencies
 ```
+```bash
+vim +c 'GoInstallBinaries'
+```
+
+```bash
+export GOPATH=~/go/; rm -rf $GOPATH/bin/gocode
+GOPATH=~/go go get -u github.com/visualfc/gocode && unset GOPATH
+vim +c 'PlugInstall'
+
 
 ```bash
 unset GOBIN
