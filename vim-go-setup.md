@@ -38,6 +38,8 @@ killall gocode -9; rm -rf /tmp/gocode-daemon*
 
 
 ```bash
+#use this as a template. https://github.com/keith6014/go/tree/master/cmd_project_template
+# it tests standard modules (fmt), externals (kingpin), and locally created modules
 rm -rf go.sum go.mod 
 unset GOPATH
 go mod init local
