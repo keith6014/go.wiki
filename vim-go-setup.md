@@ -20,3 +20,16 @@ unset GOBIN
 go mod init local
 go build cmd/mytool/main.go
 ```
+
+```vim
+" Working .vimrc
+call plug#begin()
+Plug 'gabrielelana/vim-markdown'
+Plug 'fatih/vim-go', { 'do': ':GoInstallBinaries' }
+Plug 'visualfc/gocode', { 'rtp': 'vim', 'do': '~/.vim/plugged/gocode/vim/symlink.sh' }
+call plug#end()
+
+filetype plugin on
+colorscheme slate
+```
+
