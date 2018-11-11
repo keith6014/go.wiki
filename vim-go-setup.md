@@ -5,16 +5,23 @@
 
 * Create yourself a .vimrc file which looks like this
 ```vim
+
 " Working .vimrc
 call plug#begin()
-Plug 'gabrielelana/vim-markdown'
-Plug 'fatih/vim-go', { 'do': ':GoInstallBinaries' }
-Plug 'visualfc/gocode', { 'rtp': 'vim', 'do': '~/.vim/plugged/gocode/vim/symlink.sh' }
+Plug 'https://github.com/plasticboy/vim-markdown.git', {'tags':'2.0.0'}
+Plug 'https://gitlab.com/mcepl/vim-colors-solarized.git', { 'branch': 'pull77-less-drasticSignColumn'}
+Plug 'https://github.com/fatih/vim-go.git', { 'do': ':GoInstallBinaries', 'commit': '7abf54e' }
+Plug 'https://github.com/visualfc/gocode.git', { 'commit':'dfb212f', 'rtp': 'vim', 'do': '~/.vim/plugged/gocode/vim/symlink.sh' }
 call plug#end()
 
 filetype plugin on
-colorscheme slate
+
+
+set background=dark
+let g:solarized_termcolors=256 "this is what fixed it for me
+colorscheme solarized
 ```
+
 
 ```bash
 #rm -rf  ~/.vimrc ~/.vim 
