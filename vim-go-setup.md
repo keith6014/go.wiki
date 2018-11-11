@@ -28,12 +28,6 @@ colorscheme solarized
 #rm -rf $GOPATH; mkdir -p $GOPATH
 
 curl -fLo ~/.vim/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
-
-git clone https://github.com/fatih/vim-go.git ~/.vim/plugged/vim-go \
-&& cd ~/.vim/plugged/vim-go \
-&& git reset --hard 7abf54e05015a4295bf2e3a02109238a7a926bc8
-
-mkdir -p ~/.vim && cd ~/.vim && git clone https://github.com/gabrielelana/vim-markdown.git
 export GOPATH=~/go/ #need to install Go Depedencies
 vim +'GoInstallBinaries' +qall
 rm -rf $GOPATH/bin/gocode
