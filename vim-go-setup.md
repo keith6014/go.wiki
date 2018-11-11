@@ -35,10 +35,9 @@ vim +'PlugInstall' +qall
 
 
 ```bash
-unset GOBIN
+rm -rf go.sum go.mod 
+unset GOPATH
 go mod init local
 go build cmd/mytool/main.go
 ```
-
-
 
