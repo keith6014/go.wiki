@@ -11,6 +11,7 @@ export GOPATH=~/go/ #need to install Go Depedencies
 ```
 ```bash
 vim +c 'GoInstallBinaries'
+vim +'GoInstallBinaries' +qall
 ```
 
 ```bash
