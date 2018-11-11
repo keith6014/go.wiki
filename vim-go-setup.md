@@ -29,11 +29,11 @@ colorscheme solarized
 
 curl -fLo ~/.vim/autoload/plug.vim --create-dirs https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
 export GOPATH=~/go/ #need to install Go Depedencies
+vim +'PlugInstall' +qall
 vim +'GoInstallBinaries' +qall
 rm -rf $GOPATH/bin/gocode
 go get -u github.com/visualfc/gocode && unset GOPATH
 killall gocode -9; rm -rf /tmp/gocode-daemon*
-vim +'PlugInstall' +qall
 ```
 
 
