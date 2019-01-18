@@ -1,6 +1,12 @@
 To get language omni support
 ```c-x c-o```
 
+#### Troubleshooting ####
+To see messages in vim
+```vim
+:messages
+```
+
 #### Requirements ####
 * vim-8.1
 * golang 1.11.2 
