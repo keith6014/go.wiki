@@ -1,7 +1,19 @@
-### Golang 1.11.2 linux/amd64 modules ###
+To get language omni support
+```c-x c-o```
+
 #### Requirements ####
 * vim-8.1
 * golang 1.11.2 
+
+### Golang 1.11.2 linux/amd64 without  ###
+```bash
+export GOPATH="$HOME/git/go"
+export GOBIN="$GOPATH/bin"
+```
+
+
+### Golang 1.11.2 linux/amd64 modules ###
+
 
 * Create yourself a .vimrc file which looks like this
 ```vim
