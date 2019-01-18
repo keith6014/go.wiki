@@ -38,6 +38,10 @@ filetype plugin on
 set background=dark
 let g:solarized_termcolors=256 "this is what fixed it for me
 colorscheme solarized
+let g:go_fmt_command = "goimports"                                                                                                                                                             
+                                                                                                                                                                                               
+autocmd FileType go nmap <F5> <Plug>(go-run)
+
 ```
 
 
