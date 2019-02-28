@@ -3,7 +3,6 @@
 dockerimg="test"                                                                                                                                  
 app="$1"                                                                                                                                          
 shift                                                                                                                                             
-args=("$@")                                                                                                                                       
 docker run --user $(id -u):$(id -g) "$dockerimg" python /tmp/$app.py "$@"                    
 ```
 
