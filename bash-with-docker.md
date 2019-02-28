@@ -18,7 +18,7 @@ FROM centos:7
 COPY simple_tool.py /tmp/
 ```
 
-###Python code
+### Python code
 ```python
 import argparse
 
